@@ -1,0 +1,14 @@
+C:\MyProjects\TEST_HOMEWORK\Cleverense_Soft\Task1\obj\Debug\net9.0\Task1.GeneratedMSBuildEditorConfig.editorconfig
+C:\MyProjects\TEST_HOMEWORK\Cleverense_Soft\Task1\obj\Debug\net9.0\Task1.AssemblyInfoInputs.cache
+C:\MyProjects\TEST_HOMEWORK\Cleverense_Soft\Task1\obj\Debug\net9.0\Task1.AssemblyInfo.cs
+C:\MyProjects\TEST_HOMEWORK\Cleverense_Soft\Task1\obj\Debug\net9.0\Task1.csproj.CoreCompileInputs.cache
+C:\MyProjects\TEST_HOMEWORK\Cleverense_Soft\Task1\bin\Debug\net9.0\Task1.exe
+C:\MyProjects\TEST_HOMEWORK\Cleverense_Soft\Task1\bin\Debug\net9.0\Task1.deps.json
+C:\MyProjects\TEST_HOMEWORK\Cleverense_Soft\Task1\bin\Debug\net9.0\Task1.runtimeconfig.json
+C:\MyProjects\TEST_HOMEWORK\Cleverense_Soft\Task1\bin\Debug\net9.0\Task1.dll
+C:\MyProjects\TEST_HOMEWORK\Cleverense_Soft\Task1\bin\Debug\net9.0\Task1.pdb
+C:\MyProjects\TEST_HOMEWORK\Cleverense_Soft\Task1\obj\Debug\net9.0\Task1.dll
+C:\MyProjects\TEST_HOMEWORK\Cleverense_Soft\Task1\obj\Debug\net9.0\refint\Task1.dll
+C:\MyProjects\TEST_HOMEWORK\Cleverense_Soft\Task1\obj\Debug\net9.0\Task1.pdb
+C:\MyProjects\TEST_HOMEWORK\Cleverense_Soft\Task1\obj\Debug\net9.0\Task1.genruntimeconfig.cache
+C:\MyProjects\TEST_HOMEWORK\Cleverense_Soft\Task1\obj\Debug\net9.0\ref\Task1.dll
